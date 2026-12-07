@@ -72,17 +72,27 @@ class CompareRequest(BaseModel):
 @app.get("/health")
 def health_check():
     """Health and runtime environment diagnostic check."""
-    import torch
+    torch_available = False
+    torch_version = None
+    cuda_available = False
+    try:
+        import torch
+        torch_available = True
+        torch_version = torch.__version__
+        cuda_available = torch.cuda.is_available()
+    except (ImportError, OSError):
+        pass
+
     return {
         "status": "healthy",
         "service": "InfraClarity AI Backend",
         "version": "1.0.0",
         "timestamp": datetime.utcnow().isoformat(),
         "runtime": {
-            "torch_available": True,
-            "torch_version": torch.__version__,
-            "cuda_available": torch.cuda.is_available(),
-            "device": "cuda" if torch.cuda.is_available() else "cpu",
+            "torch_available": torch_available,
+            "torch_version": torch_version,
+            "cuda_available": cuda_available,
+            "device": "cuda" if cuda_available else "cpu",
             "active_images_count": len(processor.history)
         }
     }
@@ -439,3 +449,9 @@ def download_inspection_report(image_id: str):
         media_type="text/markdown",
         headers={"Content-Disposition": f"attachment; filename=inspection_report_{image_id}.md"}
     )
+
+
+# Serve built React frontend in production (when frontend/dist exists)
+FRONTEND_DIST = os.path.abspath(os.path.join(BASE_DIR, "..", "frontend", "dist"))
+if os.path.isdir(FRONTEND_DIST):
+    app.mount("/", StaticFiles(directory=FRONTEND_DIST, html=True), name="frontend")
