@@ -1,0 +1,715 @@
+{
+  "timestamp": "2026-11-23 12:19:51",
+  "summary": [
+    {
+      "degradation": "blur",
+      "input_psnr_db": 22.17,
+      "restored_psnr_db": 21.52,
+      "delta_psnr_db": -0.65,
+      "input_ssim": 0.4362,
+      "restored_ssim": 0.3738,
+      "delta_ssim": -0.0624,
+      "avg_latency_ms": 2023.2
+    },
+    {
+      "degradation": "defocus",
+      "input_psnr_db": 22.4,
+      "restored_psnr_db": 22.54,
+      "delta_psnr_db": 0.14,
+      "input_ssim": 0.4045,
+      "restored_ssim": 0.4098,
+      "delta_ssim": 0.0053,
+      "avg_latency_ms": 2252.5
+    },
+    {
+      "degradation": "fog",
+      "input_psnr_db": 18.05,
+      "restored_psnr_db": 15.95,
+      "delta_psnr_db": -2.11,
+      "input_ssim": 0.8634,
+      "restored_ssim": 0.6671,
+      "delta_ssim": -0.1963,
+      "avg_latency_ms": 780.8
+    },
+    {
+      "degradation": "lowlight",
+      "input_psnr_db": 5.65,
+      "restored_psnr_db": 11.52,
+      "delta_psnr_db": 5.87,
+      "input_ssim": 0.3488,
+      "restored_ssim": 0.6793,
+      "delta_ssim": 0.3305,
+      "avg_latency_ms": 757.2
+    },
+    {
+      "degradation": "noise",
+      "input_psnr_db": 24.5,
+      "restored_psnr_db": 27.87,
+      "delta_psnr_db": 3.37,
+      "input_ssim": 0.5828,
+      "restored_ssim": 0.4858,
+      "delta_ssim": -0.097,
+      "avg_latency_ms": 2926.9
+    },
+    {
+      "degradation": "lowres",
+      "input_psnr_db": 23.6,
+      "restored_psnr_db": 23.04,
+      "delta_psnr_db": -0.56,
+      "input_ssim": 0.4567,
+      "restored_ssim": 0.4344,
+      "delta_ssim": -0.0223,
+      "avg_latency_ms": 473.7
+    }
+  ],
+  "detailed": [
+    {
+      "base_id": "tower_002",
+      "category": "tower",
+      "degradation": "blur",
+      "degraded": {
+        "psnr": 18.02,
+        "ssim": 0.7483,
+        "laplacian": 110.22,
+        "entropy": 6.215,
+        "noise_sigma": 0.73,
+        "contrast_pct": 14.08
+      },
+      "specialized_engine": {
+        "psnr": 17.9,
+        "ssim": 0.729,
+        "laplacian": 481.39,
+        "entropy": 6.365,
+        "noise_sigma": 1.914,
+        "contrast_pct": 14.6,
+        "time_ms": 3116.1
+      },
+      "deep_neural_net": {
+        "psnr": 15.29,
+        "ssim": 0.7312,
+        "laplacian": 149.46,
+        "entropy": 4.809,
+        "noise_sigma": 0.854,
+        "contrast_pct": 9.43,
+        "time_ms": 24385.7
+      },
+      "gain": {
+        "psnr_delta_db": -0.12,
+        "ssim_delta": -0.0193,
+        "sharpness_gain_pct": 336.8
+      }
+    },
+    {
+      "base_id": "tower_002",
+      "category": "tower",
+      "degradation": "defocus",
+      "degraded": {
+        "psnr": 18.74,
+        "ssim": 0.7726,
+        "laplacian": 3.72,
+        "entropy": 6.238,
+        "noise_sigma": 0.082,
+        "contrast_pct": 13.86
+      },
+      "specialized_engine": {
+        "psnr": 19.06,
+        "ssim": 0.7821,
+        "laplacian": 7.23,
+        "entropy": 6.281,
+        "noise_sigma": 0.197,
+        "contrast_pct": 14.28,
+        "time_ms": 3474.1
+      },
+      "deep_neural_net": {
+        "psnr": 15.59,
+        "ssim": 0.7633,
+        "laplacian": 5.98,
+        "entropy": 4.773,
+        "noise_sigma": 0.112,
+        "contrast_pct": 9.15,
+        "time_ms": 23841.7
+      },
+      "gain": {
+        "psnr_delta_db": 0.32,
+        "ssim_delta": 0.0095,
+        "sharpness_gain_pct": 94.4
+      }
+    },
+    {
+      "base_id": "tower_002",
+      "category": "tower",
+      "degradation": "fog",
+      "degraded": {
+        "psnr": 18.5,
+        "ssim": 0.9432,
+        "laplacian": 873.26,
+        "entropy": 4.347,
+        "noise_sigma": 0.821,
+        "contrast_pct": 10.83
+      },
+      "specialized_engine": {
+        "psnr": 17.79,
+        "ssim": 0.9387,
+        "laplacian": 3616.74,
+        "entropy": 6.704,
+        "noise_sigma": 1.841,
+        "contrast_pct": 23.94,
+        "time_ms": 1872.0
+      },
+      "deep_neural_net": {
+        "psnr": 16.86,
+        "ssim": 0.9062,
+        "laplacian": 1166.68,
+        "entropy": 3.64,
+        "noise_sigma": 1.028,
+        "contrast_pct": 8.5,
+        "time_ms": 20886.5
+      },
+      "gain": {
+        "psnr_delta_db": -0.71,
+        "ssim_delta": -0.0045,
+        "sharpness_gain_pct": 314.2
+      }
+    },
+    {
+      "base_id": "tower_002",
+      "category": "tower",
+      "degradation": "lowlight",
+      "degraded": {
+        "psnr": 4.98,
+        "ssim": 0.4494,
+        "laplacian": 370.19,
+        "entropy": 4.315,
+        "noise_sigma": 0.54,
+        "contrast_pct": 7.43
+      },
+      "specialized_engine": {
+        "psnr": 15.65,
+        "ssim": 0.9621,
+        "laplacian": 4721.84,
+        "entropy": 3.471,
+        "noise_sigma": 2.062,
+        "contrast_pct": 21.76,
+        "time_ms": 1828.9
+      },
+      "deep_neural_net": {
+        "psnr": 7.63,
+        "ssim": 0.6748,
+        "laplacian": 493.12,
+        "entropy": 2.865,
+        "noise_sigma": 0.684,
+        "contrast_pct": 4.88,
+        "time_ms": 23247.1
+      },
+      "gain": {
+        "psnr_delta_db": 10.67,
+        "ssim_delta": 0.5127,
+        "sharpness_gain_pct": 1175.5
+      }
+    },
+    {
+      "base_id": "tower_002",
+      "category": "tower",
+      "degradation": "noise",
+      "degraded": {
+        "psnr": 24.54,
+        "ssim": 0.3776,
+        "laplacian": 5088.94,
+        "entropy": 6.385,
+        "noise_sigma": 11.364,
+        "contrast_pct": 20.59
+      },
+      "specialized_engine": {
+        "psnr": 34.18,
+        "ssim": 0.9692,
+        "laplacian": 2999.61,
+        "entropy": 5.321,
+        "noise_sigma": 2.521,
+        "contrast_pct": 20.39,
+        "time_ms": 7593.3
+      },
+      "deep_neural_net": {
+        "psnr": 17.43,
+        "ssim": 0.3411,
+        "laplacian": 6600.78,
+        "entropy": 6.439,
+        "noise_sigma": 12.889,
+        "contrast_pct": 15.81,
+        "time_ms": 24776.2
+      },
+      "gain": {
+        "psnr_delta_db": 9.64,
+        "ssim_delta": 0.5916,
+        "sharpness_gain_pct": -41.1
+      }
+    },
+    {
+      "base_id": "tower_002",
+      "category": "tower",
+      "degradation": "lowres",
+      "degraded": {
+        "psnr": 21.85,
+        "ssim": 0.8555,
+        "laplacian": 46.38,
+        "entropy": 6.217,
+        "noise_sigma": 0.083,
+        "contrast_pct": 17.67
+      },
+      "specialized_engine": {
+        "psnr": 20.39,
+        "ssim": 0.8139,
+        "laplacian": 7.21,
+        "entropy": 6.197,
+        "noise_sigma": 0.102,
+        "contrast_pct": 16.16,
+        "time_ms": 1267.1
+      },
+      "deep_neural_net": {
+        "psnr": 16.93,
+        "ssim": 0.829,
+        "laplacian": 37.92,
+        "entropy": 4.824,
+        "noise_sigma": 0.109,
+        "contrast_pct": 11.93,
+        "time_ms": 36072.0
+      },
+      "gain": {
+        "psnr_delta_db": -1.46,
+        "ssim_delta": -0.0416,
+        "sharpness_gain_pct": -84.5
+      }
+    },
+    {
+      "base_id": "crack_002",
+      "category": "crack",
+      "degradation": "blur",
+      "degraded": {
+        "psnr": 24.25,
+        "ssim": 0.2804,
+        "laplacian": 104.63,
+        "entropy": 3.487,
+        "noise_sigma": 2.366,
+        "contrast_pct": 1.41
+      },
+      "specialized_engine": {
+        "psnr": 23.34,
+        "ssim": 0.1964,
+        "laplacian": 476.39,
+        "entropy": 4.404,
+        "noise_sigma": 4.959,
+        "contrast_pct": 2.18,
+        "time_ms": 2400.3
+      },
+      "deep_neural_net": {
+        "psnr": 20.88,
+        "ssim": 0.2764,
+        "laplacian": 155.29,
+        "entropy": 3.706,
+        "noise_sigma": 2.872,
+        "contrast_pct": 1.35,
+        "time_ms": 13331.2
+      },
+      "gain": {
+        "psnr_delta_db": -0.91,
+        "ssim_delta": -0.084,
+        "sharpness_gain_pct": 355.3
+      }
+    },
+    {
+      "base_id": "crack_002",
+      "category": "crack",
+      "degradation": "defocus",
+      "degraded": {
+        "psnr": 24.23,
+        "ssim": 0.2206,
+        "laplacian": 1.33,
+        "entropy": 2.066,
+        "noise_sigma": 0.183,
+        "contrast_pct": 1.25
+      },
+      "specialized_engine": {
+        "psnr": 24.28,
+        "ssim": 0.2237,
+        "laplacian": 4.24,
+        "entropy": 2.271,
+        "noise_sigma": 0.434,
+        "contrast_pct": 1.4,
+        "time_ms": 2681.5
+      },
+      "deep_neural_net": {
+        "psnr": 20.88,
+        "ssim": 0.2181,
+        "laplacian": 3.81,
+        "entropy": 2.061,
+        "noise_sigma": 0.278,
+        "contrast_pct": 0.92,
+        "time_ms": 4356.0
+      },
+      "gain": {
+        "psnr_delta_db": 0.05,
+        "ssim_delta": 0.0031,
+        "sharpness_gain_pct": 218.8
+      }
+    },
+    {
+      "base_id": "crack_002",
+      "category": "crack",
+      "degradation": "fog",
+      "degraded": {
+        "psnr": 17.83,
+        "ssim": 0.8235,
+        "laplacian": 592.51,
+        "entropy": 5.103,
+        "noise_sigma": 5.243,
+        "contrast_pct": 3.55
+      },
+      "specialized_engine": {
+        "psnr": 14.88,
+        "ssim": 0.5253,
+        "laplacian": 37453.95,
+        "entropy": 7.475,
+        "noise_sigma": 43.49,
+        "contrast_pct": 17.3,
+        "time_ms": 330.2
+      },
+      "deep_neural_net": {
+        "psnr": 26.99,
+        "ssim": 0.8176,
+        "laplacian": 775.83,
+        "entropy": 4.921,
+        "noise_sigma": 6.043,
+        "contrast_pct": 3.04,
+        "time_ms": 2960.4
+      },
+      "gain": {
+        "psnr_delta_db": -2.95,
+        "ssim_delta": -0.2982,
+        "sharpness_gain_pct": 6221.2
+      }
+    },
+    {
+      "base_id": "crack_002",
+      "category": "crack",
+      "degradation": "lowlight",
+      "degraded": {
+        "psnr": 5.99,
+        "ssim": 0.2985,
+        "laplacian": 400.2,
+        "entropy": 4.202,
+        "noise_sigma": 4.445,
+        "contrast_pct": 1.85
+      },
+      "specialized_engine": {
+        "psnr": 9.46,
+        "ssim": 0.5381,
+        "laplacian": 1080.71,
+        "entropy": 3.782,
+        "noise_sigma": 6.02,
+        "contrast_pct": 4.85,
+        "time_ms": 270.5
+      },
+      "deep_neural_net": {
+        "psnr": 10.33,
+        "ssim": 0.6236,
+        "laplacian": 538.48,
+        "entropy": 4.426,
+        "noise_sigma": 5.143,
+        "contrast_pct": 2.13,
+        "time_ms": 2881.1
+      },
+      "gain": {
+        "psnr_delta_db": 3.47,
+        "ssim_delta": 0.2396,
+        "sharpness_gain_pct": 170.0
+      }
+    },
+    {
+      "base_id": "crack_002",
+      "category": "crack",
+      "degradation": "noise",
+      "degraded": {
+        "psnr": 24.48,
+        "ssim": 0.6855,
+        "laplacian": 4215.53,
+        "entropy": 5.911,
+        "noise_sigma": 14.397,
+        "contrast_pct": 6.15
+      },
+      "specialized_engine": {
+        "psnr": 24.71,
+        "ssim": 0.2444,
+        "laplacian": 155.54,
+        "entropy": 1.458,
+        "noise_sigma": 0.767,
+        "contrast_pct": 2.62,
+        "time_ms": 871.5
+      },
+      "deep_neural_net": {
+        "psnr": 20.37,
+        "ssim": 0.6261,
+        "laplacian": 5541.91,
+        "entropy": 6.087,
+        "noise_sigma": 16.605,
+        "contrast_pct": 6.61,
+        "time_ms": 2677.1
+      },
+      "gain": {
+        "psnr_delta_db": 0.23,
+        "ssim_delta": -0.4411,
+        "sharpness_gain_pct": -96.3
+      }
+    },
+    {
+      "base_id": "crack_002",
+      "category": "crack",
+      "degradation": "lowres",
+      "degraded": {
+        "psnr": 24.47,
+        "ssim": 0.2572,
+        "laplacian": 4.16,
+        "entropy": 3.291,
+        "noise_sigma": 0.341,
+        "contrast_pct": 1.92
+      },
+      "specialized_engine": {
+        "psnr": 24.36,
+        "ssim": 0.2447,
+        "laplacian": 2.47,
+        "entropy": 2.704,
+        "noise_sigma": 0.317,
+        "contrast_pct": 1.57,
+        "time_ms": 95.4
+      },
+      "deep_neural_net": {
+        "psnr": 20.97,
+        "ssim": 0.252,
+        "laplacian": 6.22,
+        "entropy": 3.235,
+        "noise_sigma": 0.406,
+        "contrast_pct": 1.44,
+        "time_ms": 2796.2
+      },
+      "gain": {
+        "psnr_delta_db": -0.11,
+        "ssim_delta": -0.0125,
+        "sharpness_gain_pct": -40.6
+      }
+    },
+    {
+      "base_id": "crack_004",
+      "category": "crack",
+      "degradation": "blur",
+      "degraded": {
+        "psnr": 24.24,
+        "ssim": 0.2799,
+        "laplacian": 104.48,
+        "entropy": 3.49,
+        "noise_sigma": 2.371,
+        "contrast_pct": 1.41
+      },
+      "specialized_engine": {
+        "psnr": 23.33,
+        "ssim": 0.196,
+        "laplacian": 472.2,
+        "entropy": 4.405,
+        "noise_sigma": 4.945,
+        "contrast_pct": 2.18,
+        "time_ms": 553.2
+      },
+      "deep_neural_net": {
+        "psnr": 20.88,
+        "ssim": 0.276,
+        "laplacian": 155.12,
+        "entropy": 3.71,
+        "noise_sigma": 2.878,
+        "contrast_pct": 1.35,
+        "time_ms": 2768.5
+      },
+      "gain": {
+        "psnr_delta_db": -0.91,
+        "ssim_delta": -0.0839,
+        "sharpness_gain_pct": 352.0
+      }
+    },
+    {
+      "base_id": "crack_004",
+      "category": "crack",
+      "degradation": "defocus",
+      "degraded": {
+        "psnr": 24.23,
+        "ssim": 0.2204,
+        "laplacian": 1.32,
+        "entropy": 2.063,
+        "noise_sigma": 0.182,
+        "contrast_pct": 1.24
+      },
+      "specialized_engine": {
+        "psnr": 24.28,
+        "ssim": 0.2236,
+        "laplacian": 4.25,
+        "entropy": 2.269,
+        "noise_sigma": 0.434,
+        "contrast_pct": 1.39,
+        "time_ms": 601.8
+      },
+      "deep_neural_net": {
+        "psnr": 20.88,
+        "ssim": 0.218,
+        "laplacian": 3.82,
+        "entropy": 2.061,
+        "noise_sigma": 0.277,
+        "contrast_pct": 0.91,
+        "time_ms": 1906.7
+      },
+      "gain": {
+        "psnr_delta_db": 0.05,
+        "ssim_delta": 0.0032,
+        "sharpness_gain_pct": 222.0
+      }
+    },
+    {
+      "base_id": "crack_004",
+      "category": "crack",
+      "degradation": "fog",
+      "degraded": {
+        "psnr": 17.83,
+        "ssim": 0.8235,
+        "laplacian": 585.74,
+        "entropy": 5.103,
+        "noise_sigma": 5.217,
+        "contrast_pct": 3.54
+      },
+      "specialized_engine": {
+        "psnr": 15.17,
+        "ssim": 0.5374,
+        "laplacian": 35775.17,
+        "entropy": 7.452,
+        "noise_sigma": 42.461,
+        "contrast_pct": 16.99,
+        "time_ms": 140.2
+      },
+      "deep_neural_net": {
+        "psnr": 26.98,
+        "ssim": 0.8177,
+        "laplacian": 768.19,
+        "entropy": 4.921,
+        "noise_sigma": 6.014,
+        "contrast_pct": 3.04,
+        "time_ms": 887.5
+      },
+      "gain": {
+        "psnr_delta_db": -2.66,
+        "ssim_delta": -0.2861,
+        "sharpness_gain_pct": 6007.7
+      }
+    },
+    {
+      "base_id": "crack_004",
+      "category": "crack",
+      "degradation": "lowlight",
+      "degraded": {
+        "psnr": 5.99,
+        "ssim": 0.2985,
+        "laplacian": 398.26,
+        "entropy": 4.202,
+        "noise_sigma": 4.431,
+        "contrast_pct": 1.85
+      },
+      "specialized_engine": {
+        "psnr": 9.46,
+        "ssim": 0.5378,
+        "laplacian": 1061.36,
+        "entropy": 3.78,
+        "noise_sigma": 5.991,
+        "contrast_pct": 4.84,
+        "time_ms": 172.1
+      },
+      "deep_neural_net": {
+        "psnr": 10.33,
+        "ssim": 0.6237,
+        "laplacian": 536.67,
+        "entropy": 4.426,
+        "noise_sigma": 5.128,
+        "contrast_pct": 2.13,
+        "time_ms": 883.1
+      },
+      "gain": {
+        "psnr_delta_db": 3.47,
+        "ssim_delta": 0.2393,
+        "sharpness_gain_pct": 166.5
+      }
+    },
+    {
+      "base_id": "crack_004",
+      "category": "crack",
+      "degradation": "noise",
+      "degraded": {
+        "psnr": 24.48,
+        "ssim": 0.6852,
+        "laplacian": 4180.15,
+        "entropy": 5.909,
+        "noise_sigma": 14.336,
+        "contrast_pct": 6.14
+      },
+      "specialized_engine": {
+        "psnr": 24.71,
+        "ssim": 0.2438,
+        "laplacian": 144.67,
+        "entropy": 1.466,
+        "noise_sigma": 0.746,
+        "contrast_pct": 2.6,
+        "time_ms": 316.0
+      },
+      "deep_neural_net": {
+        "psnr": 20.37,
+        "ssim": 0.6258,
+        "laplacian": 5502.25,
+        "entropy": 6.086,
+        "noise_sigma": 16.532,
+        "contrast_pct": 6.6,
+        "time_ms": 878.5
+      },
+      "gain": {
+        "psnr_delta_db": 0.23,
+        "ssim_delta": -0.4414,
+        "sharpness_gain_pct": -96.5
+      }
+    },
+    {
+      "base_id": "crack_004",
+      "category": "crack",
+      "degradation": "lowres",
+      "degraded": {
+        "psnr": 24.48,
+        "ssim": 0.2575,
+        "laplacian": 4.28,
+        "entropy": 3.297,
+        "noise_sigma": 0.342,
+        "contrast_pct": 1.94
+      },
+      "specialized_engine": {
+        "psnr": 24.36,
+        "ssim": 0.2447,
+        "laplacian": 2.47,
+        "entropy": 2.705,
+        "noise_sigma": 0.318,
+        "contrast_pct": 1.57,
+        "time_ms": 58.4
+      },
+      "deep_neural_net": {
+        "psnr": 20.98,
+        "ssim": 0.2523,
+        "laplacian": 6.27,
+        "entropy": 3.242,
+        "noise_sigma": 0.405,
+        "contrast_pct": 1.45,
+        "time_ms": 913.7
+      },
+      "gain": {
+        "psnr_delta_db": -0.12,
+        "ssim_delta": -0.0128,
+        "sharpness_gain_pct": -42.3
+      }
+    }
+  ]
+}

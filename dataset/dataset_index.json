@@ -1,0 +1,578 @@
+[
+  {
+    "split": "train",
+    "base_id": "tower_001",
+    "category": "tower",
+    "degradation": "blur",
+    "clean_path": "train\\original\\tower_001_clean.png",
+    "degraded_path": "train\\degraded\\tower_001_blur.png"
+  },
+  {
+    "split": "train",
+    "base_id": "tower_001",
+    "category": "tower",
+    "degradation": "defocus",
+    "clean_path": "train\\original\\tower_001_clean.png",
+    "degraded_path": "train\\degraded\\tower_001_defocus.png"
+  },
+  {
+    "split": "train",
+    "base_id": "tower_001",
+    "category": "tower",
+    "degradation": "fog",
+    "clean_path": "train\\original\\tower_001_clean.png",
+    "degraded_path": "train\\degraded\\tower_001_fog.png"
+  },
+  {
+    "split": "train",
+    "base_id": "tower_001",
+    "category": "tower",
+    "degradation": "lowlight",
+    "clean_path": "train\\original\\tower_001_clean.png",
+    "degraded_path": "train\\degraded\\tower_001_lowlight.png"
+  },
+  {
+    "split": "train",
+    "base_id": "tower_001",
+    "category": "tower",
+    "degradation": "noise",
+    "clean_path": "train\\original\\tower_001_clean.png",
+    "degraded_path": "train\\degraded\\tower_001_noise.png"
+  },
+  {
+    "split": "train",
+    "base_id": "tower_001",
+    "category": "tower",
+    "degradation": "lowres",
+    "clean_path": "train\\original\\tower_001_clean.png",
+    "degraded_path": "train\\degraded\\tower_001_lowres.png"
+  },
+  {
+    "split": "train",
+    "base_id": "tower_003",
+    "category": "tower",
+    "degradation": "blur",
+    "clean_path": "train\\original\\tower_003_clean.png",
+    "degraded_path": "train\\degraded\\tower_003_blur.png"
+  },
+  {
+    "split": "train",
+    "base_id": "tower_003",
+    "category": "tower",
+    "degradation": "defocus",
+    "clean_path": "train\\original\\tower_003_clean.png",
+    "degraded_path": "train\\degraded\\tower_003_defocus.png"
+  },
+  {
+    "split": "train",
+    "base_id": "tower_003",
+    "category": "tower",
+    "degradation": "fog",
+    "clean_path": "train\\original\\tower_003_clean.png",
+    "degraded_path": "train\\degraded\\tower_003_fog.png"
+  },
+  {
+    "split": "train",
+    "base_id": "tower_003",
+    "category": "tower",
+    "degradation": "lowlight",
+    "clean_path": "train\\original\\tower_003_clean.png",
+    "degraded_path": "train\\degraded\\tower_003_lowlight.png"
+  },
+  {
+    "split": "train",
+    "base_id": "tower_003",
+    "category": "tower",
+    "degradation": "noise",
+    "clean_path": "train\\original\\tower_003_clean.png",
+    "degraded_path": "train\\degraded\\tower_003_noise.png"
+  },
+  {
+    "split": "train",
+    "base_id": "tower_003",
+    "category": "tower",
+    "degradation": "lowres",
+    "clean_path": "train\\original\\tower_003_clean.png",
+    "degraded_path": "train\\degraded\\tower_003_lowres.png"
+  },
+  {
+    "split": "train",
+    "base_id": "tower_004",
+    "category": "tower",
+    "degradation": "blur",
+    "clean_path": "train\\original\\tower_004_clean.png",
+    "degraded_path": "train\\degraded\\tower_004_blur.png"
+  },
+  {
+    "split": "train",
+    "base_id": "tower_004",
+    "category": "tower",
+    "degradation": "defocus",
+    "clean_path": "train\\original\\tower_004_clean.png",
+    "degraded_path": "train\\degraded\\tower_004_defocus.png"
+  },
+  {
+    "split": "train",
+    "base_id": "tower_004",
+    "category": "tower",
+    "degradation": "fog",
+    "clean_path": "train\\original\\tower_004_clean.png",
+    "degraded_path": "train\\degraded\\tower_004_fog.png"
+  },
+  {
+    "split": "train",
+    "base_id": "tower_004",
+    "category": "tower",
+    "degradation": "lowlight",
+    "clean_path": "train\\original\\tower_004_clean.png",
+    "degraded_path": "train\\degraded\\tower_004_lowlight.png"
+  },
+  {
+    "split": "train",
+    "base_id": "tower_004",
+    "category": "tower",
+    "degradation": "noise",
+    "clean_path": "train\\original\\tower_004_clean.png",
+    "degraded_path": "train\\degraded\\tower_004_noise.png"
+  },
+  {
+    "split": "train",
+    "base_id": "tower_004",
+    "category": "tower",
+    "degradation": "lowres",
+    "clean_path": "train\\original\\tower_004_clean.png",
+    "degraded_path": "train\\degraded\\tower_004_lowres.png"
+  },
+  {
+    "split": "train",
+    "base_id": "pipeline_001",
+    "category": "pipeline",
+    "degradation": "blur",
+    "clean_path": "train\\original\\pipeline_001_clean.png",
+    "degraded_path": "train\\degraded\\pipeline_001_blur.png"
+  },
+  {
+    "split": "train",
+    "base_id": "pipeline_001",
+    "category": "pipeline",
+    "degradation": "defocus",
+    "clean_path": "train\\original\\pipeline_001_clean.png",
+    "degraded_path": "train\\degraded\\pipeline_001_defocus.png"
+  },
+  {
+    "split": "train",
+    "base_id": "pipeline_001",
+    "category": "pipeline",
+    "degradation": "fog",
+    "clean_path": "train\\original\\pipeline_001_clean.png",
+    "degraded_path": "train\\degraded\\pipeline_001_fog.png"
+  },
+  {
+    "split": "train",
+    "base_id": "pipeline_001",
+    "category": "pipeline",
+    "degradation": "lowlight",
+    "clean_path": "train\\original\\pipeline_001_clean.png",
+    "degraded_path": "train\\degraded\\pipeline_001_lowlight.png"
+  },
+  {
+    "split": "train",
+    "base_id": "pipeline_001",
+    "category": "pipeline",
+    "degradation": "noise",
+    "clean_path": "train\\original\\pipeline_001_clean.png",
+    "degraded_path": "train\\degraded\\pipeline_001_noise.png"
+  },
+  {
+    "split": "train",
+    "base_id": "pipeline_001",
+    "category": "pipeline",
+    "degradation": "lowres",
+    "clean_path": "train\\original\\pipeline_001_clean.png",
+    "degraded_path": "train\\degraded\\pipeline_001_lowres.png"
+  },
+  {
+    "split": "train",
+    "base_id": "pipeline_003",
+    "category": "pipeline",
+    "degradation": "blur",
+    "clean_path": "train\\original\\pipeline_003_clean.png",
+    "degraded_path": "train\\degraded\\pipeline_003_blur.png"
+  },
+  {
+    "split": "train",
+    "base_id": "pipeline_003",
+    "category": "pipeline",
+    "degradation": "defocus",
+    "clean_path": "train\\original\\pipeline_003_clean.png",
+    "degraded_path": "train\\degraded\\pipeline_003_defocus.png"
+  },
+  {
+    "split": "train",
+    "base_id": "pipeline_003",
+    "category": "pipeline",
+    "degradation": "fog",
+    "clean_path": "train\\original\\pipeline_003_clean.png",
+    "degraded_path": "train\\degraded\\pipeline_003_fog.png"
+  },
+  {
+    "split": "train",
+    "base_id": "pipeline_003",
+    "category": "pipeline",
+    "degradation": "lowlight",
+    "clean_path": "train\\original\\pipeline_003_clean.png",
+    "degraded_path": "train\\degraded\\pipeline_003_lowlight.png"
+  },
+  {
+    "split": "train",
+    "base_id": "pipeline_003",
+    "category": "pipeline",
+    "degradation": "noise",
+    "clean_path": "train\\original\\pipeline_003_clean.png",
+    "degraded_path": "train\\degraded\\pipeline_003_noise.png"
+  },
+  {
+    "split": "train",
+    "base_id": "pipeline_003",
+    "category": "pipeline",
+    "degradation": "lowres",
+    "clean_path": "train\\original\\pipeline_003_clean.png",
+    "degraded_path": "train\\degraded\\pipeline_003_lowres.png"
+  },
+  {
+    "split": "train",
+    "base_id": "pipeline_004",
+    "category": "pipeline",
+    "degradation": "blur",
+    "clean_path": "train\\original\\pipeline_004_clean.png",
+    "degraded_path": "train\\degraded\\pipeline_004_blur.png"
+  },
+  {
+    "split": "train",
+    "base_id": "pipeline_004",
+    "category": "pipeline",
+    "degradation": "defocus",
+    "clean_path": "train\\original\\pipeline_004_clean.png",
+    "degraded_path": "train\\degraded\\pipeline_004_defocus.png"
+  },
+  {
+    "split": "train",
+    "base_id": "pipeline_004",
+    "category": "pipeline",
+    "degradation": "fog",
+    "clean_path": "train\\original\\pipeline_004_clean.png",
+    "degraded_path": "train\\degraded\\pipeline_004_fog.png"
+  },
+  {
+    "split": "train",
+    "base_id": "pipeline_004",
+    "category": "pipeline",
+    "degradation": "lowlight",
+    "clean_path": "train\\original\\pipeline_004_clean.png",
+    "degraded_path": "train\\degraded\\pipeline_004_lowlight.png"
+  },
+  {
+    "split": "train",
+    "base_id": "pipeline_004",
+    "category": "pipeline",
+    "degradation": "noise",
+    "clean_path": "train\\original\\pipeline_004_clean.png",
+    "degraded_path": "train\\degraded\\pipeline_004_noise.png"
+  },
+  {
+    "split": "train",
+    "base_id": "pipeline_004",
+    "category": "pipeline",
+    "degradation": "lowres",
+    "clean_path": "train\\original\\pipeline_004_clean.png",
+    "degraded_path": "train\\degraded\\pipeline_004_lowres.png"
+  },
+  {
+    "split": "train",
+    "base_id": "crack_001",
+    "category": "crack",
+    "degradation": "blur",
+    "clean_path": "train\\original\\crack_001_clean.png",
+    "degraded_path": "train\\degraded\\crack_001_blur.png"
+  },
+  {
+    "split": "train",
+    "base_id": "crack_001",
+    "category": "crack",
+    "degradation": "defocus",
+    "clean_path": "train\\original\\crack_001_clean.png",
+    "degraded_path": "train\\degraded\\crack_001_defocus.png"
+  },
+  {
+    "split": "train",
+    "base_id": "crack_001",
+    "category": "crack",
+    "degradation": "fog",
+    "clean_path": "train\\original\\crack_001_clean.png",
+    "degraded_path": "train\\degraded\\crack_001_fog.png"
+  },
+  {
+    "split": "train",
+    "base_id": "crack_001",
+    "category": "crack",
+    "degradation": "lowlight",
+    "clean_path": "train\\original\\crack_001_clean.png",
+    "degraded_path": "train\\degraded\\crack_001_lowlight.png"
+  },
+  {
+    "split": "train",
+    "base_id": "crack_001",
+    "category": "crack",
+    "degradation": "noise",
+    "clean_path": "train\\original\\crack_001_clean.png",
+    "degraded_path": "train\\degraded\\crack_001_noise.png"
+  },
+  {
+    "split": "train",
+    "base_id": "crack_001",
+    "category": "crack",
+    "degradation": "lowres",
+    "clean_path": "train\\original\\crack_001_clean.png",
+    "degraded_path": "train\\degraded\\crack_001_lowres.png"
+  },
+  {
+    "split": "train",
+    "base_id": "crack_003",
+    "category": "crack",
+    "degradation": "blur",
+    "clean_path": "train\\original\\crack_003_clean.png",
+    "degraded_path": "train\\degraded\\crack_003_blur.png"
+  },
+  {
+    "split": "train",
+    "base_id": "crack_003",
+    "category": "crack",
+    "degradation": "defocus",
+    "clean_path": "train\\original\\crack_003_clean.png",
+    "degraded_path": "train\\degraded\\crack_003_defocus.png"
+  },
+  {
+    "split": "train",
+    "base_id": "crack_003",
+    "category": "crack",
+    "degradation": "fog",
+    "clean_path": "train\\original\\crack_003_clean.png",
+    "degraded_path": "train\\degraded\\crack_003_fog.png"
+  },
+  {
+    "split": "train",
+    "base_id": "crack_003",
+    "category": "crack",
+    "degradation": "lowlight",
+    "clean_path": "train\\original\\crack_003_clean.png",
+    "degraded_path": "train\\degraded\\crack_003_lowlight.png"
+  },
+  {
+    "split": "train",
+    "base_id": "crack_003",
+    "category": "crack",
+    "degradation": "noise",
+    "clean_path": "train\\original\\crack_003_clean.png",
+    "degraded_path": "train\\degraded\\crack_003_noise.png"
+  },
+  {
+    "split": "train",
+    "base_id": "crack_003",
+    "category": "crack",
+    "degradation": "lowres",
+    "clean_path": "train\\original\\crack_003_clean.png",
+    "degraded_path": "train\\degraded\\crack_003_lowres.png"
+  },
+  {
+    "split": "validation",
+    "base_id": "pipeline_002",
+    "category": "pipeline",
+    "degradation": "blur",
+    "clean_path": "validation\\original\\pipeline_002_clean.png",
+    "degraded_path": "validation\\degraded\\pipeline_002_blur.png"
+  },
+  {
+    "split": "validation",
+    "base_id": "pipeline_002",
+    "category": "pipeline",
+    "degradation": "defocus",
+    "clean_path": "validation\\original\\pipeline_002_clean.png",
+    "degraded_path": "validation\\degraded\\pipeline_002_defocus.png"
+  },
+  {
+    "split": "validation",
+    "base_id": "pipeline_002",
+    "category": "pipeline",
+    "degradation": "fog",
+    "clean_path": "validation\\original\\pipeline_002_clean.png",
+    "degraded_path": "validation\\degraded\\pipeline_002_fog.png"
+  },
+  {
+    "split": "validation",
+    "base_id": "pipeline_002",
+    "category": "pipeline",
+    "degradation": "lowlight",
+    "clean_path": "validation\\original\\pipeline_002_clean.png",
+    "degraded_path": "validation\\degraded\\pipeline_002_lowlight.png"
+  },
+  {
+    "split": "validation",
+    "base_id": "pipeline_002",
+    "category": "pipeline",
+    "degradation": "noise",
+    "clean_path": "validation\\original\\pipeline_002_clean.png",
+    "degraded_path": "validation\\degraded\\pipeline_002_noise.png"
+  },
+  {
+    "split": "validation",
+    "base_id": "pipeline_002",
+    "category": "pipeline",
+    "degradation": "lowres",
+    "clean_path": "validation\\original\\pipeline_002_clean.png",
+    "degraded_path": "validation\\degraded\\pipeline_002_lowres.png"
+  },
+  {
+    "split": "test",
+    "base_id": "tower_002",
+    "category": "tower",
+    "degradation": "blur",
+    "clean_path": "test\\original\\tower_002_clean.png",
+    "degraded_path": "test\\degraded\\tower_002_blur.png"
+  },
+  {
+    "split": "test",
+    "base_id": "tower_002",
+    "category": "tower",
+    "degradation": "defocus",
+    "clean_path": "test\\original\\tower_002_clean.png",
+    "degraded_path": "test\\degraded\\tower_002_defocus.png"
+  },
+  {
+    "split": "test",
+    "base_id": "tower_002",
+    "category": "tower",
+    "degradation": "fog",
+    "clean_path": "test\\original\\tower_002_clean.png",
+    "degraded_path": "test\\degraded\\tower_002_fog.png"
+  },
+  {
+    "split": "test",
+    "base_id": "tower_002",
+    "category": "tower",
+    "degradation": "lowlight",
+    "clean_path": "test\\original\\tower_002_clean.png",
+    "degraded_path": "test\\degraded\\tower_002_lowlight.png"
+  },
+  {
+    "split": "test",
+    "base_id": "tower_002",
+    "category": "tower",
+    "degradation": "noise",
+    "clean_path": "test\\original\\tower_002_clean.png",
+    "degraded_path": "test\\degraded\\tower_002_noise.png"
+  },
+  {
+    "split": "test",
+    "base_id": "tower_002",
+    "category": "tower",
+    "degradation": "lowres",
+    "clean_path": "test\\original\\tower_002_clean.png",
+    "degraded_path": "test\\degraded\\tower_002_lowres.png"
+  },
+  {
+    "split": "test",
+    "base_id": "crack_002",
+    "category": "crack",
+    "degradation": "blur",
+    "clean_path": "test\\original\\crack_002_clean.png",
+    "degraded_path": "test\\degraded\\crack_002_blur.png"
+  },
+  {
+    "split": "test",
+    "base_id": "crack_002",
+    "category": "crack",
+    "degradation": "defocus",
+    "clean_path": "test\\original\\crack_002_clean.png",
+    "degraded_path": "test\\degraded\\crack_002_defocus.png"
+  },
+  {
+    "split": "test",
+    "base_id": "crack_002",
+    "category": "crack",
+    "degradation": "fog",
+    "clean_path": "test\\original\\crack_002_clean.png",
+    "degraded_path": "test\\degraded\\crack_002_fog.png"
+  },
+  {
+    "split": "test",
+    "base_id": "crack_002",
+    "category": "crack",
+    "degradation": "lowlight",
+    "clean_path": "test\\original\\crack_002_clean.png",
+    "degraded_path": "test\\degraded\\crack_002_lowlight.png"
+  },
+  {
+    "split": "test",
+    "base_id": "crack_002",
+    "category": "crack",
+    "degradation": "noise",
+    "clean_path": "test\\original\\crack_002_clean.png",
+    "degraded_path": "test\\degraded\\crack_002_noise.png"
+  },
+  {
+    "split": "test",
+    "base_id": "crack_002",
+    "category": "crack",
+    "degradation": "lowres",
+    "clean_path": "test\\original\\crack_002_clean.png",
+    "degraded_path": "test\\degraded\\crack_002_lowres.png"
+  },
+  {
+    "split": "test",
+    "base_id": "crack_004",
+    "category": "crack",
+    "degradation": "blur",
+    "clean_path": "test\\original\\crack_004_clean.png",
+    "degraded_path": "test\\degraded\\crack_004_blur.png"
+  },
+  {
+    "split": "test",
+    "base_id": "crack_004",
+    "category": "crack",
+    "degradation": "defocus",
+    "clean_path": "test\\original\\crack_004_clean.png",
+    "degraded_path": "test\\degraded\\crack_004_defocus.png"
+  },
+  {
+    "split": "test",
+    "base_id": "crack_004",
+    "category": "crack",
+    "degradation": "fog",
+    "clean_path": "test\\original\\crack_004_clean.png",
+    "degraded_path": "test\\degraded\\crack_004_fog.png"
+  },
+  {
+    "split": "test",
+    "base_id": "crack_004",
+    "category": "crack",
+    "degradation": "lowlight",
+    "clean_path": "test\\original\\crack_004_clean.png",
+    "degraded_path": "test\\degraded\\crack_004_lowlight.png"
+  },
+  {
+    "split": "test",
+    "base_id": "crack_004",
+    "category": "crack",
+    "degradation": "noise",
+    "clean_path": "test\\original\\crack_004_clean.png",
+    "degraded_path": "test\\degraded\\crack_004_noise.png"
+  },
+  {
+    "split": "test",
+    "base_id": "crack_004",
+    "category": "crack",
+    "degradation": "lowres",
+    "clean_path": "test\\original\\crack_004_clean.png",
+    "degraded_path": "test\\degraded\\crack_004_lowres.png"
+  }
+]
