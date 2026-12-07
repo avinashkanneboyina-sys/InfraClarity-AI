@@ -7,6 +7,10 @@
 [![React 18](https://img.shields.io/badge/React-18-cyan.svg)](https://react.dev/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.30%2B-red.svg)](https://streamlit.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Render-46E3B7.svg?logo=render)](https://infraclarity-ai-yxvw.onrender.com)
+
+> **Live Web App:** https://infraclarity-ai-yxvw.onrender.com  
+> **API Health / Docs:** [Health](https://infraclarity-ai-yxvw.onrender.com/health) · [Swagger UI](https://infraclarity-ai-yxvw.onrender.com/docs) *(Render Free Tier may take ~30–50s on first wake-up after inactivity)*
 
 **InfraClarity AI** is an end-to-end Computer Vision and Deep Learning system designed to restore, enhance, and analyze degraded visual inspection imagery from electrical transmission towers, power distribution lines, midstream oil & gas pipelines, and solar utility farms.
 
